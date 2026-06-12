@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureAddonsAddons",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-addons-addons"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-addons-addons?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
